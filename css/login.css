@@ -1,0 +1,130 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:#F5F7FA;
+}
+
+.contenedor{
+    display:grid;
+    grid-template-columns:1fr 450px;
+    min-height:100vh;
+}
+
+.lado-izquierdo{
+    background:linear-gradient(135deg,#07152D,#005BFF);
+    color:white;
+    padding:80px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.lado-izquierdo h1{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.lado-izquierdo p{
+    font-size:20px;
+    color:#DCE7F7;
+    max-width:500px;
+}
+
+.lado-izquierdo img{
+    width:350px;
+    margin-top:40px;
+}
+
+.login-container{
+    background:white;
+    padding:60px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.login-container h2{
+    font-size:40px;
+    color:#07152D;
+    margin-bottom:40px;
+}
+
+.input-group{
+    position:relative;
+    margin-bottom:25px;
+}
+
+.input-group i{
+    position:absolute;
+    left:20px;
+    top:18px;
+    color:#7B8794;
+}
+
+.input-group input{
+    width:100%;
+    padding:18px 18px 18px 50px;
+    border:1px solid #D9E2EC;
+    border-radius:15px;
+    font-size:16px;
+}
+
+.input-group input:focus{
+    outline:none;
+    border-color:#00AEEF;
+}
+
+button{
+    width:100%;
+    padding:18px;
+    border:none;
+    border-radius:15px;
+    background:linear-gradient(135deg,#00AEEF,#005BFF);
+    color:white;
+    font-size:17px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:translateY(-3px);
+}
+
+.error{
+    color:red;
+    margin-top:20px;
+    text-align:center;
+}
+
+@media(max-width:1000px){
+
+    .contenedor{
+        grid-template-columns:1fr;
+    }
+
+    .lado-izquierdo{
+        display:none;
+    }
+}
+
+.enlace-registro{
+    margin-top:20px;
+    text-align:center;
+    color:#666;
+}
+
+.enlace-registro a{
+    color:#00AEEF;
+    text-decoration:none;
+    font-weight:600;
+}
+
+.enlace-registro a:hover{
+    text-decoration:underline;
+}
